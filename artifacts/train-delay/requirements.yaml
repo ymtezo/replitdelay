@@ -1,0 +1,10 @@
+packages:
+  "react-leaflet": "React components for Leaflet maps"
+  "leaflet": "Core map library"
+  "@types/leaflet": "TypeScript definitions for Leaflet"
+  "date-fns": "For human-readable time formatting (e.g., '10 minutes ago')"
+  "framer-motion": "For smooth list animations and layout transitions"
+
+notes:
+  - The API structure uses hooks generated from OpenAPI spec by Orval in @workspace/api-client-react.
+  - The Leaflet map requires its CSS to be imported globally to render tiles properly.
